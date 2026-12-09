@@ -12,7 +12,7 @@
 
 ## 在线使用
 
-访问 [GitHub Pages 网站](https://yingqili318-ctrl.github.io/ielts-supervision-manager/)。
+访问 https://github.com/yingqili318-ctrl/ielts-supervision-manager.git。
 
 如果页面暂时无法打开，请在仓库的 **Settings → Pages** 中将发布来源设置为 `main` 分支的 `/(root)` 目录，并等待部署完成。
 
